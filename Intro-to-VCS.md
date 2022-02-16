@@ -2,14 +2,15 @@
 Version control systems are a category of software tools that helps in recording changes made to files by keeping a track of modifications done to the code along with the information like who made and what change has been made. 
 
 # Importance of VCS
-1 It enhances the project development speed by providing efficient collaboration.
+```
+* It enhances the project development speed by providing efficient collaboration.
 
-2 It reduce possibilities of errors and conflicts meanwhile project development through traceability to every small change.
+* It reduce possibilities of errors and conflicts meanwhile project development through traceability to every small change.
 
-3 It helps in recovery in case of any disaster or contingent situation.
+* It helps in recovery in case of any disaster or contingent situation.
 
-4 It informs us about Who, What, When, Why changes have been made.
-
+* It informs us about Who, What, When, Why changes have been made.
+```
 # Types Of Version Control System
 There are three types of version control system
 ### Local Version Control System
