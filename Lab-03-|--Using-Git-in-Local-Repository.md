@@ -16,3 +16,15 @@ To have a better understanding of the workflow , we need to understand the terms
 ### Staging Area
 Staging area is like a rough draft space, it's where we can  add the version of a Readme file or code. It is used to build up a set of changes that we want to commit together.
 
+### Local Repository
+Git local repository is the one on which we will make local changes. It is  a local repo present on our computer. Local repository has exactly the same features and functionality as any other Git repository. 
+
+## Commands used in the Local Repo
+```
+git init : turns a directory into an empty Git repository
+git clone : to create a local working copy of an existing remote repository
+git add : adds files in the to the staging area for Git
+git commit: record the changes made to the files to a local repository
+git status : returns the current state of the repository
+git log : to show the chronological commit history for a repository
+git push : sends local commits to the remote repository
